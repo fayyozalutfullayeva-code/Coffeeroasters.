@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: "Roboto", sans-serif;
+}
+.header{
+  background-color: #F3D7B7;
+  padding: 50px 0;
+}
+.header-container{
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header-logo{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 235px;
+  height: 24px;
+}
+.header-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+.header-menu li a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333333;
+  letter-spacing: 1px;
+}
+.head{
+    display: flex;
+    margin-top: 150px;
+}
+.chap{
+    margin-left: 60px;
+}
+.kotta{
+    color: #000000;
+    font-size: 50px;
+    margin-bottom: 60px;
+}
+.matn{
+    color: #000000;
+    gap: 20px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+.coin{
+    position: absolute;
+    z-index: 2;
+    top: 140px;
+    right: 560px;
+    background-image: url(./img/foto1.png) center/cover no-repeat;
+    width: 140px;
+    height: 140px;
+    background-position: center;
+    display: block;
+    transform: rotate(0deg);
+    animation-name: spiner;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-fill-mode: both;
+    animation-timing-function: linear;
+}
+@keyframes spiner{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+.top{
+    margin-left: 210px;
+}
+.orta{
+    display: flex;
+    margin-top: 150px;
+    margin-left: 60px;
+    margin-bottom: 200px;
+}
+.qism{
+    margin-left: 300px;
+}
+.com{
+    color: #000000;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+.were{
+    color: #333333;
+    line-height: 1.6;
+}
+.pas{
+    background: #C99B67;
+    display: flex;
+    
+}
+.qismm{
+    margin-top: 90px;
+    color: #FFFFFF;
+    margin-left: 60px;
+    
+}
+.unco{
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+.alt{
+    line-height: 1.6;
+    font-size: 13px;
+    margin-bottom: 100px;
+}
+.foto{
+    margin-left: 220px;
+    margin-top: -140px;
+}
+.footer {
+  background-color: #F3D7B7;
+  padding: 50px 0;
+  
+}
+.footer-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 235px;
+  height: 24px;
+}
+.footer-menu {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+.footer-menu li a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333333;
+  letter-spacing: 1px;
+}
+.footer-menu li a:hover {
+  color: #000;
+}
+.footer-social {
+  display: flex;
+  gap: 20px;
+}
+.footer-social a {
+  color: #333;
+  font-size: 18px;
+  transition: 0.3s;
+}
+.footer-social a:hover {
+  color: #000;
+}
+
